@@ -1,0 +1,24 @@
+h1{
+    color:rgb(105, 11, 11);
+    background-color: aquamarine;
+}
+.image{
+        width:200px;
+        height:100px;
+    }
+  .hh1{
+    color:brown;
+    background-color: rgb(89, 129, 240);
+  }  
+  .hh2{
+    color:rgb(101, 17, 17);
+    background-color: rgb(40, 221, 227);
+  }
+  div>ul{
+    color:cyan;
+   
+  }
+  div>ol{
+    color:blue;
+     
+  }

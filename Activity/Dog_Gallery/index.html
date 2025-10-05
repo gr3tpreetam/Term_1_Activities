@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Dog Gallery</title>
+    <style>
+      * {
+        box-sizing: border-box;
+        margin: 0;
+        padding: 0;
+        font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+      }
+
+      body {
+        background: #f0f0f0;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        flex-direction: column;
+        min-height: 100vh;
+        padding: 40px 20px;
+      }
+
+      h1 {
+        margin-bottom: 30px;
+        color: #333;
+        font-size: 36px;
+        text-align: center;
+      }
+
+      .gallery {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 20px;
+        width: 100%;
+        max-width: 1000px;
+      }
+
+      .card {
+        position: relative;
+        overflow: hidden;
+        border-radius: 15px;
+        box-shadow: 0 10px 20px rgba(0, 0, 0, 0.2);
+        cursor: pointer;
+        transition: transform 0.3s, box-shadow 0.3s;
+      }
+
+      .card:hover {
+        transform: scale(1.05);
+        box-shadow: 0 15px 30px rgba(0, 0, 0, 0.3);
+      }
+
+      .card img {
+        width: 100%;
+        height: 250px;
+        object-fit: cover;
+        display: block;
+        transition: transform 0.3s;
+      }
+
+      .card:hover img {
+        transform: scale(1.1);
+      }
+
+      .card .info {
+        position: absolute;
+        bottom: 0;
+        background: rgba(0, 0, 0, 0.6);
+        color: #fff;
+        width: 100%;
+        padding: 10px 15px;
+        text-align: center;
+        font-size: 18px;
+        opacity: 0;
+        transition: opacity 0.3s;
+      }
+
+      .card:hover .info {
+        opacity: 1;
+      }
+
+      @media (max-width: 900px) {
+        .gallery {
+          grid-template-columns: repeat(2, 1fr);
+        }
+      }
+
+      @media (max-width: 600px) {
+        .gallery {
+          grid-template-columns: 1fr;
+        }
+        .card img {
+          height: 200px;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <h1>Dog Gallery</h1>
+
+    <div class="gallery">
+      <div class="card">
+        <img src="./dogImg.jpeg" alt="Max" />
+        <div class="info">Max</div>
+      </div>
+      <div class="card">
+        <img src="./download (1).jpeg" alt="Bella" />
+        <div class="info">Bella</div>
+      </div>
+      <div class="card">
+        <img src="./download (2).jpeg" alt="Charlie" />
+        <div class="info">Charlie</div>
+      </div>
+      <div class="card">
+        <img src="./Vruno.jpg" alt="Lucy" />
+        <div class="info">Lucy</div>
+      </div>
+      <div class="card">
+        <img src="./download (3).jpeg" alt="Cooper" />
+        <div class="info">Cooper</div>
+      </div>
+      <div class="card">
+        <img src="./download (4).jpeg" alt="Daisy" />
+        <div class="info">Daisy</div>
+      </div>
+      <div class="card">
+        <img src="./download (5).jpeg" alt="Buddy" />
+        <div class="info">Buddy</div>
+      </div>
+      <div class="card">
+        <img src="./images (1).jpeg" alt="Luna" />
+        <div class="info">Luna</div>
+      </div>
+      <div class="card">
+        <img src="./images.jpeg" alt="Rocky" />
+        <div class="info">Rocky</div>
+      </div>
+    </div>
+  </body>
+</html>

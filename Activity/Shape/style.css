@@ -1,0 +1,44 @@
+
+body {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    min-height: 100vh;
+    margin: 0;
+}
+
+.shape {
+    margin-bottom: 40px;
+}
+
+.circle {
+    width: 120px;
+    height: 120px;
+    background-color: #d93434; 
+    border-radius: 50%; 
+}
+.diamond {
+    width: 90px;
+    height: 90px;
+    background-color: #1e3de4; 
+    transform: rotate(45deg); 
+}
+.rectangle {
+    width: 240px;
+    height: 120px;
+    background-color: #5cf1f1;
+}
+
+.square {
+    width: 120px;
+    height: 120px;
+    background-color: #f5ee31;
+}
+.triangle {
+    width: 0;
+    height: 0;
+    border-left: 75px solid transparent;
+    border-right: 75px solid transparent;
+    border-bottom: 130px solid #52d152; 
+}
